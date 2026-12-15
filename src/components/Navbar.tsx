@@ -94,7 +94,7 @@ export const Navbar: React.FC = () => {
         <div className="hidden md:flex items-center shrink-0">
           <a
             href="#contacto"
-            className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold tracking-wide transition-all duration-200 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+            className="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FF6B35] hover:bg-[#E85A24] text-white text-xs font-semibold tracking-wide transition-all duration-200 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
           >
             <span>Solicitar diagnóstico</span>
             <ArrowUpRight
@@ -146,7 +146,7 @@ export const Navbar: React.FC = () => {
             <a
               href="#contacto"
               onClick={() => setMobileMenuOpen(false)}
-              className="min-h-[44px] w-full flex items-center justify-center gap-2 text-xs font-semibold text-white bg-[#C2410C] hover:bg-[#9A3412] rounded-full transition-colors"
+              className="min-h-[44px] w-full flex items-center justify-center gap-2 text-xs font-semibold text-white bg-[#FF6B35] hover:bg-[#E85A24] rounded-full transition-colors"
             >
               <span>Solicitar diagnóstico</span>
               <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />

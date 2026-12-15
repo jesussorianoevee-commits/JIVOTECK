@@ -124,7 +124,7 @@ export const Contact: React.FC = () => {
 
               <a
                 href={mailtoHref}
-                className="w-full py-3.5 px-6 bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold tracking-wide rounded-full transition-colors flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                className="w-full py-3.5 px-6 bg-[#FF6B35] hover:bg-[#E85A24] text-white text-xs font-semibold tracking-wide rounded-full transition-colors flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
               >
                 <Mail className="w-4 h-4" aria-hidden="true" />
                 <span>Abrir cliente de correo</span>
@@ -216,7 +216,7 @@ export const Contact: React.FC = () => {
                         onClick={() => setSelectedSubject(cat)}
                         className={`px-3.5 py-2 rounded-full text-xs font-medium border transition-all ${
                           active
-                            ? 'bg-[#C2410C] border-[#C2410C] text-white'
+                            ? 'bg-[#FF6B35] border-[#FF6B35] text-white'
                             : 'bg-[#0F1715] border-white/15 text-white/75 hover:border-white/30 hover:text-white'
                         }`}
                       >
@@ -281,7 +281,7 @@ export const Contact: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-3 pt-1">
                 <a
                   href={mailtoHref}
-                  className="flex-1 py-3.5 px-6 bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold tracking-wide rounded-full transition-colors flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                  className="flex-1 py-3.5 px-6 bg-[#FF6B35] hover:bg-[#E85A24] text-white text-xs font-semibold tracking-wide rounded-full transition-colors flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
                 >
                   <Send className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Enviar correo prellenado</span>

@@ -36,7 +36,7 @@ export const HowWeBuild: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
         <div className="max-w-3xl space-y-3">
-          <span className="text-xs font-semibold tracking-[0.18em] text-[#C2410C] uppercase block">
+          <span className="text-xs font-semibold tracking-[0.18em] text-[#FF6B35] uppercase block">
             Metodología Corporativa
           </span>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-[#16221F] tracking-[-0.025em] leading-[1.14]">
@@ -53,7 +53,7 @@ export const HowWeBuild: React.FC = () => {
           {stages.map((item) => (
             <div key={item.step} className="space-y-4 pt-2 group">
               <div className="flex items-center justify-between">
-                <span className="font-display text-3xl font-semibold text-[#16221F]/45 group-hover:text-[#C2410C] transition-colors">
+                <span className="font-display text-3xl font-semibold text-[#16221F]/20 group-hover:text-[#FF6B35] transition-colors">
                   {item.step}
                 </span>
                 <span className="text-[11px] font-mono text-[#2F5F50] font-semibold uppercase tracking-wider">
@@ -75,7 +75,7 @@ export const HowWeBuild: React.FC = () => {
         {/* Corporate AI & Reliability Assurance Bar */}
         <div className="p-6 sm:p-7 rounded-3xl bg-[#F8F6F1] border border-[#E5E0D5] grid grid-cols-1 md:grid-cols-3 gap-5">
           <div className="flex items-start gap-3">
-            <Cpu className="w-5 h-5 text-[#C2410C] shrink-0 mt-0.5" aria-hidden="true" />
+            <Cpu className="w-5 h-5 text-[#FF6B35] shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <span className="block text-xs font-semibold text-[#16221F]">
                 IA con respaldo técnico
