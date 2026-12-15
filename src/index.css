@@ -3,22 +3,28 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
 }
 
-/* Warm minimalist scrollbar */
+/* Harmonized Pine-Charcoal & Sand scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF8F5;
+  background: #0F1715;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D8D2C6;
+  background: #243A34;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #8FA89B;
+  background: #FF6B35;
+}
+
+/* Subtle architectural dot matrix harmonized with Pine-Charcoal */
+.bg-pine-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
 /* Reduced motion preference */
