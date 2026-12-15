@@ -38,7 +38,7 @@ export const About: React.FC = () => {
       ...siteConfig.leadership.technical,
       icon: Cpu,
       accentBg: 'bg-[#16221F]',
-      accentIcon: 'text-[#FF6B35]',
+      accentIcon: 'text-[#C2410C]',
       badgeStyle: 'bg-[#16221F] text-white',
     },
     {
@@ -58,7 +58,7 @@ export const About: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <span className="text-xs font-semibold tracking-[0.18em] text-[#FF6B35] uppercase block">
+            <span className="text-xs font-semibold tracking-[0.18em] text-[#C2410C] uppercase block">
               Sobre JIVOTECK
             </span>
 
@@ -67,7 +67,7 @@ export const About: React.FC = () => {
             </h2>
 
             <p className="text-base sm:text-lg text-[#16221F]/80 leading-relaxed">
-              Desde Aguascalientes, México, unimos más de 11 años de experiencia en
+              Desde Aguascalientes, México, unimos más de 10 años de experiencia en
               planta y automatización con dirección estratégica de marketing para crear
               tecnología e IA aplicada que verdaderamente conecta con el mercado.
             </p>
@@ -75,7 +75,7 @@ export const About: React.FC = () => {
 
           <div className="lg:col-span-6">
             <div className="p-8 sm:p-10 rounded-3xl bg-[#16221F] text-white border border-white/10 space-y-5 shadow-pine-glass">
-              <span className="text-[11px] font-semibold tracking-[0.16em] text-[#FF6B35] uppercase block">
+              <span className="text-[11px] font-semibold tracking-[0.16em] text-[#C2410C] uppercase block">
                 Nuestra filosofía
               </span>
 
@@ -93,7 +93,7 @@ export const About: React.FC = () => {
           </div>
         </div>
 
-        {/* Dual Executive Leadership: Engineering/Industrial (+11 yrs) + Marketing */}
+        {/* Dual Executive Leadership: Engineering/Industrial (+10 yrs) + Marketing */}
         <div className="space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-[#D8D2C6] pb-4">
             <div className="space-y-1">
@@ -136,7 +136,7 @@ export const About: React.FC = () => {
                       <h4 className="font-display text-2xl font-semibold text-[#16221F] tracking-tight">
                         {leader.name}
                       </h4>
-                      <p className="text-xs sm:text-sm font-medium text-[#FF6B35] mt-0.5">
+                      <p className="text-xs sm:text-sm font-medium text-[#C2410C] mt-0.5">
                         {leader.role}
                       </p>
                     </div>
@@ -166,7 +166,7 @@ export const About: React.FC = () => {
                       href={leader.linkedinUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#16221F] hover:bg-[#FF6B35] text-white text-xs font-semibold tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#16221F] hover:bg-[#C2410C] text-white text-xs font-semibold tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
                     >
                       <Linkedin className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Ver trayectoria en LinkedIn</span>
@@ -184,7 +184,7 @@ export const About: React.FC = () => {
           {officialValues.map((val, idx) => {
             const Icon = val.icon;
             const iconBg = idx === 1 ? 'bg-[#2F5F50]' : 'bg-[#16221F]';
-            const iconColor = idx === 1 ? 'text-white' : 'text-[#FF6B35]';
+            const iconColor = idx === 1 ? 'text-white' : 'text-[#C2410C]';
             return (
               <div
                 key={val.title}

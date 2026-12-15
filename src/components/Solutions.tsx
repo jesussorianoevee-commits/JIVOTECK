@@ -72,7 +72,7 @@ export const Solutions: React.FC = () => {
         {/* Executive Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="max-w-3xl space-y-3">
-            <span className="text-xs font-semibold tracking-[0.18em] text-[#FF6B35] uppercase block">
+            <span className="text-xs font-semibold tracking-[0.18em] text-[#C2410C] uppercase block">
               Soluciones Corporativas
             </span>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-[#16221F] tracking-[-0.025em] leading-[1.14]">
@@ -87,7 +87,7 @@ export const Solutions: React.FC = () => {
 
           <a
             href="#contacto"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#16221F] hover:bg-[#FF6B35] text-white text-xs font-semibold tracking-wide transition-colors self-start lg:self-auto shrink-0 shadow-jivo-card"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#16221F] hover:bg-[#C2410C] text-white text-xs font-semibold tracking-wide transition-colors self-start lg:self-auto shrink-0 shadow-jivo-card"
           >
             <span>Evaluar una solución</span>
             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -101,7 +101,7 @@ export const Solutions: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-11 h-11 rounded-2xl bg-[#16221F] text-white flex items-center justify-center">
-                  <Target className="w-5 h-5 text-[#FF6B35]" aria-hidden="true" />
+                  <Target className="w-5 h-5 text-[#C2410C]" aria-hidden="true" />
                 </div>
                 <span className="text-[11px] font-mono text-[#2F5F50] font-semibold uppercase tracking-wider">
                   01 · Marketing B2B Contextual
@@ -113,8 +113,8 @@ export const Solutions: React.FC = () => {
               </h3>
 
               <p className="text-sm sm:text-base text-[#16221F]/75 leading-relaxed">
-                Mediante publicidad contextual no invasiva dentro de ecosistemas técnicos,
-                posicionamos marcas, distribuidores y proveedores justo en el instante en
+                Estamos preparando publicidad contextual no invasiva dentro de ecosistemas
+                técnicos para posicionar marcas, distribuidores y proveedores justo en el instante en
                 que ingeniería, mantenimiento o compras buscan una alternativa confiable.
               </p>
             </div>
@@ -122,7 +122,7 @@ export const Solutions: React.FC = () => {
             {/* Outcome Funnel Strip */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-[#EAE5DC]">
               <div className="p-3.5 rounded-2xl bg-[#F8F6F1] border border-[#E5E0D5]">
-                <span className="block text-[10px] font-mono text-[#FF6B35] font-semibold uppercase">
+                <span className="block text-[10px] font-mono text-[#C2410C] font-semibold uppercase">
                   Paso 01
                 </span>
                 <span className="block text-xs font-semibold text-[#16221F] mt-0.5">
@@ -130,7 +130,7 @@ export const Solutions: React.FC = () => {
                 </span>
               </div>
               <div className="p-3.5 rounded-2xl bg-[#F8F6F1] border border-[#E5E0D5]">
-                <span className="block text-[10px] font-mono text-[#FF6B35] font-semibold uppercase">
+                <span className="block text-[10px] font-mono text-[#C2410C] font-semibold uppercase">
                   Paso 02
                 </span>
                 <span className="block text-xs font-semibold text-[#16221F] mt-0.5">
@@ -154,7 +154,7 @@ export const Solutions: React.FC = () => {
             <div className="p-7 rounded-3xl bg-white border border-[#E5E0D5] shadow-jivo-card hover:shadow-jivo-hover transition-all duration-300 space-y-3.5 flex-1">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-2xl bg-[#16221F] text-white flex items-center justify-center">
-                  <Cpu className="w-4 h-4 text-[#FF6B35]" aria-hidden="true" />
+                  <Cpu className="w-4 h-4 text-[#C2410C]" aria-hidden="true" />
                 </div>
                 <span className="text-[11px] font-mono text-[#2F5F50] font-semibold uppercase tracking-wider">
                   02 · IA Aplicada & Software
@@ -175,7 +175,7 @@ export const Solutions: React.FC = () => {
                 <span className="text-[#16221F]/60">Precisión y trazabilidad</span>
                 <a
                   href="#contacto"
-                  className="inline-flex items-center gap-1 text-[#FF6B35] hover:text-[#E85A24] font-semibold"
+                  className="inline-flex items-center gap-1 text-[#C2410C] hover:text-[#9A3412] font-semibold"
                 >
                   <span>Explorar solución</span>
                   <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -211,7 +211,7 @@ export const Solutions: React.FC = () => {
         <div className="rounded-3xl bg-[#16221F] text-white p-7 sm:p-10 border border-white/10 shadow-pine-glass space-y-8">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-white/10 pb-6">
             <div className="space-y-1.5 max-w-2xl">
-              <span className="text-[11px] font-semibold tracking-[0.16em] text-[#FF6B35] uppercase flex items-center gap-1.5">
+              <span className="text-[11px] font-semibold tracking-[0.16em] text-[#C2410C] uppercase flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{thesisContent.eyebrow}</span>
               </span>
