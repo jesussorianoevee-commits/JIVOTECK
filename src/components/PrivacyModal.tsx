@@ -66,7 +66,7 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="px-5 py-2.5 bg-[#16221F] hover:bg-[#C2410C] text-white text-xs font-semibold rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+            className="px-5 py-2.5 bg-[#16221F] hover:bg-[#FF6B35] text-white text-xs font-semibold rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
           >
             Entendido
           </button>

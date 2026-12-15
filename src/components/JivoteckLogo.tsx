@@ -96,7 +96,7 @@ export const JivoteckLogo: React.FC<LogoProps> = ({
       ) : (
         <div className="flex flex-col items-start">
           <svg
-            viewBox="0 0 340 118"
+            viewBox="0 0 332 118"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
             className={`${sizeHeights[size]} w-auto transition-transform duration-200 group-hover:scale-[1.02]`}
@@ -118,7 +118,6 @@ export const JivoteckLogo: React.FC<LogoProps> = ({
               fill="#FF6B35"
             />
 
-            <g transform="translate(8 0)">
             {/* Top Row Wordmark: JIVO (geometric vector paths) */}
             {/* J */}
             <path
@@ -170,7 +169,6 @@ export const JivoteckLogo: React.FC<LogoProps> = ({
               d="M 287 48 L 300 48 L 300 83 L 315.5 66.5 L 330 66.5 L 312.5 85 L 331 111 L 316 111 L 303.5 93 L 300 96.5 L 300 111 L 287 111 Z"
               fill={wordmarkColor}
             />
-            </g>
           </svg>
 
           {showSubtitle && (

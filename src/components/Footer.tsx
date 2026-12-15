@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Linkedin, Mail, Youtube } from 'lucide-react';
+import { Linkedin, Mail } from 'lucide-react';
 import { JivoteckLogo } from './JivoteckLogo';
 import { siteConfig } from '../config/siteConfig';
 import { PrivacyModal } from './PrivacyModal';
@@ -52,32 +52,19 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-3">
             <a
               href={`mailto:${siteConfig.contact.primaryEmail}`}
-              className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#C2410C] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+              className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
               title="Contacto por Correo"
               aria-label="Escribir correo a JIVOTECK"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
             </a>
 
-            {siteConfig.social.youtube && (
-              <a
-                href={siteConfig.social.youtube}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#C2410C] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
-                title="YouTube de Industrialpedia"
-                aria-label="YouTube de Industrialpedia"
-              >
-                <Youtube className="w-4 h-4" aria-hidden="true" />
-              </a>
-            )}
-
             {siteConfig.social.linkedin && (
               <a
                 href={siteConfig.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#C2410C] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
                 title="LinkedIn corporativo de JIVOTECK"
                 aria-label="LinkedIn corporativo de JIVOTECK"
               >
