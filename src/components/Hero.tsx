@@ -82,8 +82,9 @@ export const Hero: React.FC = () => {
           <div className="lg:col-span-6 space-y-7">
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#1D2E2A]/90 border border-white/15 backdrop-blur-md">
               <ShieldCheck className="w-3.5 h-3.5 text-[#FF6B35]" aria-hidden="true" />
-              <span className="text-[11px] font-semibold tracking-[0.14em] text-[#F8F6F1] uppercase">
-                JIVOTECK · Innovación Tecnológica e IA Aplicada
+              <span className="text-[11px] font-semibold tracking-[0.14em] text-[#F8F6F1] uppercase whitespace-nowrap">
+                <span className="hidden sm:inline">JIVOTECK · Innovación Tecnológica e IA Aplicada</span>
+                <span className="sm:hidden">JIVOTECK · IA Aplicada</span>
               </span>
             </div>
 
@@ -96,7 +97,7 @@ export const Hero: React.FC = () => {
             <p className="text-base sm:text-lg text-white/80 leading-relaxed font-normal max-w-xl">
               En <strong className="text-white font-semibold">JIVOTECK</strong> combinamos{' '}
               <strong className="text-white font-semibold">
-                más de 11 años de experiencia en automatización, diagnóstico de
+                más de 10 años de experiencia en automatización, diagnóstico de
                 mantenimiento y áreas industriales
               </strong>{' '}
               con software propio, inteligencia artificial confiable y marketing B2B para
@@ -107,7 +108,7 @@ export const Hero: React.FC = () => {
             <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               <a
                 href="#contacto"
-                className="group bg-[#FF6B35] hover:bg-[#E85A24] text-white px-7 py-3.5 rounded-full font-semibold text-xs tracking-wide transition-all duration-200 inline-flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                className="group bg-[#C2410C] hover:bg-[#9A3412] text-white px-7 py-3.5 rounded-full font-semibold text-xs tracking-wide transition-all duration-200 inline-flex items-center justify-center gap-2 shadow-orange-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
               >
                 <span>Hablar sobre tu necesidad</span>
                 <ArrowRight
@@ -129,7 +130,7 @@ export const Hero: React.FC = () => {
             <div className="pt-6 border-t border-white/10 grid grid-cols-3 gap-4">
               <div>
                 <span className="block text-xs font-semibold text-white">
-                  +11 Años en Industria
+                  +10 Años en Industria
                 </span>
                 <span className="block text-[11px] text-white/60 mt-0.5">
                   Automatización y mantenimiento
@@ -209,7 +210,7 @@ export const Hero: React.FC = () => {
                           <div
                             className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
                               isSelected
-                                ? 'bg-[#FF6B35] text-white'
+                                ? 'bg-[#C2410C] text-white'
                                 : 'bg-[#0F1715] text-white/70 border border-white/10'
                             }`}
                           >

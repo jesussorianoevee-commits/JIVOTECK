@@ -50,7 +50,7 @@ export const Ecosystem: React.FC = () => {
         {/* Executive Portfolio Header */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 space-y-3">
-            <span className="text-xs font-semibold tracking-[0.18em] text-[#FF6B35] uppercase block">
+            <span className="text-xs font-semibold tracking-[0.18em] text-[#C2410C] uppercase block">
               Proyectos Tecnológicos de Valor
             </span>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-white tracking-[-0.025em] leading-[1.14]">
@@ -88,7 +88,7 @@ export const Ecosystem: React.FC = () => {
 
                 <div className="flex items-center gap-3.5">
                   <div className="w-11 h-11 rounded-2xl bg-[#0F1715] border border-white/15 flex items-center justify-center shrink-0">
-                    <Layers className="w-5 h-5 text-[#FF6B35]" aria-hidden="true" />
+                    <Layers className="w-5 h-5 text-[#C2410C]" aria-hidden="true" />
                   </div>
                   <div>
                     <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white tracking-tight">
@@ -126,7 +126,7 @@ export const Ecosystem: React.FC = () => {
                       Canal B2B contextual
                     </span>
                     <span className="block text-[11px] text-white/65 mt-0.5">
-                      Presencia comercial no invasiva
+                      Presencia comercial no invasiva (en preparación)
                     </span>
                   </div>
                 </div>
@@ -148,7 +148,7 @@ export const Ecosystem: React.FC = () => {
                     href={siteConfig.industrialpedia.websiteUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full py-3.5 px-6 rounded-full bg-[#FF6B35] hover:bg-[#E85A24] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 shadow-orange-glow transition-colors"
+                    className="w-full py-3.5 px-6 rounded-full bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 shadow-orange-glow transition-colors"
                   >
                     <span>Visitar Industrialpedia</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -183,7 +183,7 @@ export const Ecosystem: React.FC = () => {
 
                 <div className="flex items-center gap-3.5">
                   <div className="w-11 h-11 rounded-2xl bg-[#0F1715] border border-white/15 flex items-center justify-center shrink-0">
-                    <Mic className="w-5 h-5 text-[#FF6B35]" aria-hidden="true" />
+                    <Mic className="w-5 h-5 text-[#C2410C]" aria-hidden="true" />
                   </div>
                   <div>
                     <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white tracking-tight">
@@ -243,7 +243,7 @@ export const Ecosystem: React.FC = () => {
                     href={siteConfig.oficinaPorVoz.websiteUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full py-3.5 px-6 rounded-full bg-[#FF6B35] hover:bg-[#E85A24] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 shadow-orange-glow transition-colors"
+                    className="w-full py-3.5 px-6 rounded-full bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 shadow-orange-glow transition-colors"
                   >
                     <span>Probar Oficina por Voz</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -275,7 +275,7 @@ export const Ecosystem: React.FC = () => {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <div className="w-10 h-10 rounded-2xl bg-[#0F1715] border border-white/15 flex items-center justify-center">
-                      <Icon className="w-4 h-4 text-[#FF6B35]" aria-hidden="true" />
+                      <Icon className="w-4 h-4 text-[#C2410C]" aria-hidden="true" />
                     </div>
                     <span className="text-[11px] font-mono text-white/60">
                       INICIATIVA {v.index} · {v.stage}
@@ -283,7 +283,7 @@ export const Ecosystem: React.FC = () => {
                   </div>
 
                   <div>
-                    <span className="text-[11px] text-[#FF6B35] font-medium block mb-1">
+                    <span className="text-[11px] text-[#C2410C] font-medium block mb-1">
                       {v.category}
                     </span>
                     <h3 className="font-display text-xl font-semibold text-white tracking-tight">
@@ -345,7 +345,7 @@ export const Ecosystem: React.FC = () => {
 
             <a
               href="#contacto"
-              className="w-full py-3 px-5 rounded-full bg-[#0F1715] hover:bg-[#FF6B35] border border-white/15 hover:border-[#FF6B35] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 transition-colors"
+              className="w-full py-3 px-5 rounded-full bg-[#0F1715] hover:bg-[#C2410C] border border-white/15 hover:border-[#C2410C] text-white text-xs font-semibold tracking-wide inline-flex items-center justify-center gap-2 transition-colors"
             >
               <span>Platicar sobre tu proyecto</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />

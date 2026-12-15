@@ -18,6 +18,7 @@ export interface SiteConfig {
   social: {
     github?: string;
     linkedin?: string;
+    youtube?: string;
     twitter?: string;
     instagram?: string;
   };
@@ -44,21 +45,22 @@ export const siteConfig: SiteConfig = {
   name: "JIVOTECK",
   tagline: "Corporativo de Innovación Tecnológica e IA Aplicada",
   description:
-    "JIVOTECK es un corporativo mexicano de innovación tecnológica respaldado por más de 11 años de experiencia en automatización, diagnóstico en mantenimiento, áreas industriales y liderazgo estratégico en marketing.",
+    "JIVOTECK es un corporativo mexicano de innovación tecnológica respaldado por más de 10 años de experiencia en automatización, diagnóstico en mantenimiento, áreas industriales y liderazgo estratégico en marketing.",
   contact: {
     primaryEmail: "contacto@jivoteck.com",
     location: "Aguascalientes, México"
   },
   social: {
     linkedin: "https://www.linkedin.com/company/jivoteck/",
+    youtube: "https://www.youtube.com/@industrialpedia",
   },
   leadership: {
     technical: {
       name: "Humberto Soriano Trujillo",
       role: "Dirección Técnica · Tecnología e Industria",
-      badge: "+11 años de experiencia industrial",
+      badge: "+10 años de experiencia industrial",
       summary:
-        "Más de 11 años de trayectoria directa en automatización, diagnóstico en mantenimiento y áreas industriales, trasladando el criterio real de planta al diseño de software propio e inteligencia artificial confiable.",
+        "Más de 10 años de trayectoria directa en automatización, diagnóstico en mantenimiento y áreas industriales, trasladando el criterio real de planta al diseño de software propio e inteligencia artificial confiable.",
       specialties: [
         "Automatización industrial",
         "Diagnóstico en mantenimiento",
@@ -93,6 +95,6 @@ export const siteConfig: SiteConfig = {
     title: "Oficina por Voz",
     subtitle: "Asistente inteligente de productividad por voz e inclusión",
     description:
-      "Aplicación de inteligencia artificial multi-agente y control por voz diseñada para que personas ciegas o con baja visión dicten datos, verifiquen cada cambio y exporten informes sincronizados en Excel y Word."
+      "Aplicación de inteligencia artificial multi-agente y control por voz diseñada para que personas ciegas, con baja visión o cansancio visual dicten datos, verifiquen cada cambio y exporten informes sincronizados en Excel y Word."
   }
 };
