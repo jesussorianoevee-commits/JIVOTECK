@@ -17,25 +17,23 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="bg-[#0F1715] text-white border-t border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-10">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-          <div className="space-y-3">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-6">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <a
               href="#inicio"
               className="inline-block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35] rounded-lg"
               aria-label="JIVOTECK Inicio"
             >
-              <JivoteckLogo size="md" variant="dark" />
+              <JivoteckLogo size="sm" variant="dark" />
             </a>
-
-            <div className="space-y-0.5 text-xs text-white/60">
-              <p className="text-white/85 font-medium">© 2026 JIVOTECK</p>
-              <p>Corporativo de Innovación Tecnológica e IA Aplicada.</p>
-            </div>
+            <span className="text-xs text-white/60 sm:border-l sm:border-white/15 sm:pl-4">
+              © 2026 JIVOTECK · Innovación Tecnológica e IA Aplicada
+            </span>
           </div>
 
           <nav
-            className="flex flex-wrap items-center gap-5 sm:gap-6 text-xs sm:text-sm text-white/75"
+            className="flex flex-wrap items-center gap-4 sm:gap-5 text-xs text-white/75"
             aria-label="Navegación del pie"
           >
             {footerLinks.map((link) => (
@@ -49,10 +47,10 @@ export const Footer: React.FC = () => {
             ))}
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5">
             <a
               href={`mailto:${siteConfig.contact.primaryEmail}`}
-              className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+              className="w-9 h-9 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
               title="Contacto por Correo"
               aria-label="Escribir correo a JIVOTECK"
             >
@@ -64,7 +62,7 @@ export const Footer: React.FC = () => {
                 href={siteConfig.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-[#FF6B35] flex items-center justify-center text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]"
                 title="LinkedIn corporativo de JIVOTECK"
                 aria-label="LinkedIn corporativo de JIVOTECK"
               >
@@ -74,7 +72,7 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-white/55">
+        <div className="pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/55">
           <p>{siteConfig.contact.location} · Todos los derechos reservados.</p>
 
           <button
